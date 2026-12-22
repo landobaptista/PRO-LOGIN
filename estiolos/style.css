@@ -6,3 +6,42 @@ VERDE: #40A09D
 LILAS: #5F2C82
 */
 
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html , body{
+    background-color: #5f2c82;
+    width: 100vw;
+    height: 100vh;
+}
+main{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+section#login{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    background-color: #FFFF;
+    width: 250px;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 0px 10px #000000d3;
+}
+section#login > div#imagem{
+    display: block;
+    background: #5f2c82 url("../img/irina-blok-pq.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+section#login > div#form{
+    display: block;
+    padding: 10px;
+}

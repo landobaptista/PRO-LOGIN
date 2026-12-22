@@ -43,5 +43,8 @@
         float: left;
         width: 50%;
        }
+       section#login p{
+        font-size: 1em;
+       }
 
 }

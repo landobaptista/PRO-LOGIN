@@ -21,7 +21,20 @@
 
                   <p>Faça login para poder acessa a sua conta e fazer as suas configurações para uma melhor navegação</p>
 
-                  <form action="login.php" method="post">
+                  <form action="login.php" method="post" autocomplete="on">
+
+                    <div class="campo">
+                        <input type="email" name="login" id="i-login" placeholder="Email" autocomplete="email" required>
+                         <label for="i-login">Login</label>
+                    </div>
+
+                    <div class="campo">
+                        <input type="password" name="senha" id="senha" placeholder="password" autocomplete="current-password" required minlength="8" maxlength="20">
+                          <label for="senha">Senha</label>
+
+                    </div>
+                    <input type="submit" value="entrar">
+                    <a href="#">esquece a senha</a>
 
                   </form>
 

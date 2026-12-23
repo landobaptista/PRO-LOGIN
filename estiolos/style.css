@@ -54,6 +54,21 @@ section#login  h1{
 section#login p{
     font-size: 0.8em;
 }
+div.campo{
+    background-color: #5f2c82;
+    border-radius: 5px;
+    display: block;
+    margin: 5px;
+   
+}
+div.campo > input{
+    display: block;
+    width: 100%;
+    height: 35px;
+    border: 0.2px solid black;
+     border-radius: 8px;
+     padding: 5px;
+}
 form > input[type="submit"]{
     display: block;
     width: 100%;
@@ -61,8 +76,34 @@ form > input[type="submit"]{
     background-color: #847156;
     border: none;
     border-radius: 6px;
+    margin-bottom: 10px;
+    color: #FFFF;
+    cursor: pointer;
+    box-sizing: border-box;
 }
 input[type="submit"]:hover{
 background-color: #dfb57c;
+color: #000000;
+ border: 3px solid #8471566d;
     
+}
+a.buton{
+    background-color: #ffffff;
+    width: 100%;
+    height: 35px;
+    border: 0.2px solid #847156;
+    border-radius: 6px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+   color: #847156;
+    cursor: pointer;
+    line-height: 35px;
+    box-sizing: border-box;
+    
+}
+a.buton:hover{
+    background-color: #dfb57c;
+    color: #000000;
+    border: 3px solid #8471566d;
 }
